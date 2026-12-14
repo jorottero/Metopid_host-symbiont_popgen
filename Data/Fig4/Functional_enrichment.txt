@@ -1,0 +1,83 @@
+Function	Category	Enrichment_score	Associated_groups
+"Cobalt-precorrin-6B (C15)-methyltransferase"	"Cobalamin biosynthesis"	58.00007373	BI27A
+"Aquaporin Z"	"Membrane transport"	58.00007373	BI27A
+"Succinate-semialdehyde dehydrogenase / glutarate-semialdehyde dehydrogenase"	"Other amino acid metabolism"	58.00007373	BI27A
+"Large subunit ribosomal protein L18"	"Protein metabolism"	58.00007373	BI27A
+"Nitrogenase molybdenum-iron protein alpha chain"	"Nitrogen fixation"	42.23169529	BI27A,BLAMEL4B,FARO3,FRESH-SALT210,JUMA2M
+"Carbonic anhydrase"	"pH homeostasis"	58.00042704	BI27A,BLAMEL4B,FARO3,FRESH-SALT210,JUMA2M
+"3-isopropylmalate/(R)-2-methylmalate dehydratase large subunit"	"Branched-chain amino acid metabolism"	58.00000359	BI27A,BLAMEL4B,FARO3,FRESH-SALT210,SALT16B
+"Integrase/recombinase XerD"	"Cell division"	58.00000359	BI27A,BLAMEL4B,FARO3,FRESH-SALT210,SALT16B
+"DTDP-4-dehydrorhamnose 3,5-epimerase"	"Polyketide sugar unit biosynthesis"	45.70241312	BI27A,BLAMEL4B,FARO3,FRESH-SALT210,SALT16B
+"CRISPR-associated protein Csd1"	"Antiviral defense"	58.00003029	BI27A,BLAMEL4B,FARO3,JUMA2M,SALT16B
+"CRISPR-associated protein Csd2"	"Antiviral defense"	58.00003029	BI27A,BLAMEL4B,FARO3,JUMA2M,SALT16B
+"CRISPR-associated protein Cas5d"	"Antiviral defense"	58.00003029	BI27A,BLAMEL4B,FARO3,JUMA2M,SALT16B
+"Dihydroxy-acid dehydratase"	"Branched-chain amino acid metabolism"	58.00003029	BI27A,BLAMEL4B,FARO3,JUMA2M,SALT16B
+"23S rRNA (pseudouridine1915-N3)-methyltransferase"	"Protein metabolism"	58.00003029	BI27A,BLAMEL4B,FARO3,JUMA2M,SALT16B
+"Glutamate:GABA antiporter"	"Membrane transport"	54.45894774	BI27A,BLAMEL4B,FRESH-SALT210
+"Chorismate mutase / prephenate dehydrogenase"	"Aromatic amino acid metabolism"	58.00006025	BI27A,BLAMEL4B,FRESH-SALT210,JUMA2M
+"Cobyrinic acid a,c-diamide synthase"	"Cobalamin biosynthesis"	58.00006025	BI27A,BLAMEL4B,FRESH-SALT210,JUMA2M
+"Tellurite methyltransferase"	"Stress response"	54.08837452	BI27A,BLAMEL4B,FRESH-SALT210,JUMA2M
+"MRNA interferase MazF"	"Stress response"	48.34580725	BI27A,BLAMEL4B,FRESH-SALT210,JUMA2M
+"ATP phosphoribosyltransferase"	"Aromatic amino acid metabolism"	58.00042704	BI27A,BLAMEL4B,FRESH-SALT210,JUMA2M,SALT16B
+"Phosphoribosylformimino-5-aminoimidazole carboxamide ribotide isomerase"	"Aromatic amino acid metabolism"	58.00042704	BI27A,BLAMEL4B,FRESH-SALT210,JUMA2M,SALT16B
+"Exopolyphosphatase / guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase"	"Nucleotide metabolism"	58.00042704	BI27A,BLAMEL4B,FRESH-SALT210,JUMA2M,SALT16B
+"Translation initiation factor 1"	"Protein metabolism"	48.87307833	BI27A,BLAMEL4B,FRESH-SALT210,JUMA2M,SALT16B
+"Peptide-methionine (S)-S-oxide reductase"	"Stress response"	48.87307833	BI27A,BLAMEL4B,FRESH-SALT210,JUMA2M,SALT16B
+"Peptide-methionine (R)-S-oxide reductase"	"Stress response"	58.00042704	BI27A,BLAMEL4B,FRESH-SALT210,JUMA2M,SALT16B
+"Glycerophosphoryl diester phosphodiesterase"	"Glycerophospholipid metabolism"	48.77517087	BI27A,BLAMEL4B,FRESH-SALT210,SALT16B
+"Fructose-bisphosphate aldolase / 2-amino-3,7-dideoxy-D-threo-hept-6-ulosonate synthase"	"Glycolysis"	58.00005919	BI27A,BLAMEL4B,FRESH-SALT210,SALT16B
+"ABC-2 type transport system ATP-binding protein"	"Membrane transport"	58.00000126	BI27A,BLAMEL4B,JUMA2M,SALT16B
+"Long-chain acyl-CoA synthetase"	"beta-Oxidation"	53.15050372	BI27A,FARO3,FRESH-SALT210,JUMA2M
+"(R)-citramalate synthase"	"Branched-chain amino acid metabolism"	58.00000121	BI27A,FARO3,JUMA2M
+"Cobalt/nickel transport protein"	"Membrane transport"	58.00000121	BI27A,FARO3,JUMA2M
+"ATP-binding cassette, subfamily B, bacterial IrtA/YbtP"	"Membrane transport"	52.79483819	BI27A,FARO3,JUMA2M
+"Phosphoribosyl-ATP pyrophosphohydrolase"	"Aromatic amino acid metabolism"	58.00000569	BI27A,FARO3,JUMA2M,SALT16B
+"D-alanyl-D-alanine carboxypeptidase"	"Cell wall biosynthesis"	58.00000569	BI27A,FARO3,JUMA2M,SALT16B
+"Inhibitor of cysteine peptidase"	"Cell regulation and signaling"	58.00000569	BI27A,FARO3,JUMA2M,SALT16B
+"Arsenate reductase (thioredoxin)"	"Stress response"	58.00000569	BI27A,FARO3,JUMA2M,SALT16B
+"Chloride channel protein, CIC family"	"Membrane transport"	53.88533073	BI27A,FRESH-SALT210
+"3-isopropylmalate dehydrogenase"	"Branched-chain amino acid metabolism"	58.00001205	BI27A,JUMA2M
+"Cobalt-precorrin-5B (C1)-methyltransferase"	"Cobalamin biosynthesis"	58.00001205	BI27A,JUMA2M
+"Cobalt-precorrin 5A hydrolase"	"Cobalamin biosynthesis"	58.00001205	BI27A,JUMA2M
+"Precorrin-3B C17-methyltransferase / cobalt-factor III methyltransferase"	"Cobalamin biosynthesis"	58.00001205	BI27A,JUMA2M
+"Precorrin-4/cobalt-precorrin-4 C11-methyltransferase"	"Cobalamin biosynthesis"	58.00001205	BI27A,JUMA2M
+"Precorrin-8X/cobalt-precorrin-8 methylmutase"	"Cobalamin biosynthesis"	58.00001205	BI27A,JUMA2M
+"Precorrin-2/cobalt-factor-2 C20-methyltransferase"	"Cobalamin biosynthesis"	58.00001205	BI27A,JUMA2M
+"5-methylcytosine-specific restriction enzyme A"	"Antiviral defense"	58.00007373	BLAMEL4B
+"2-isopropylmalate synthase"	"Branched-chain amino acid metabolism"	52.09625695	BLAMEL4B,FARO3,FRESH-SALT210,JUMA2M
+"Anthranilate synthase component II"	"Aromatic amino acid metabolism"	58.00007373	BLAMEL4B,FARO3,FRESH-SALT210,JUMA2M,SALT16B
+"Lrp/AsnC family transcriptional regulator, leucine-responsive regulatory protein"	"Cell regulation and signaling"	58.00007373	BLAMEL4B,FARO3,FRESH-SALT210,JUMA2M,SALT16B
+"Membrane-bound hydrogenase subunit alpha"	"Hydrogen metabolism"	52.15972586	BLAMEL4B,FARO3,FRESH-SALT210,JUMA2M,SALT16B
+"Arsenical pump membrane protein"	"Membrane transport"	40.33204169	BLAMEL4B,FARO3,FRESH-SALT210,JUMA2M,SALT16B
+"Glucose-1-phosphate cytidylyltransferase"	"Nucleotide sugar biosynthesis"	46.27655848	BLAMEL4B,FARO3,FRESH-SALT210,SALT16B
+"Aminopeptidase N"	"Protein metabolism"	34.96124207	BLAMEL4B,FARO3,FRESH-SALT210,SALT16B
+"Diamine N-acetyltransferase"	"Other amino acid metabolism"	58.00000569	BLAMEL4B,FRESH-SALT210
+"Menaquinone-dependent protoporphyrinogen oxidase"	"Heme biosynthesis"	54.68261462	BLAMEL4B,FRESH-SALT210,JUMA2M
+"DNA primase"	"DNA metabolism"	39.50740787	BLAMEL4B,FRESH-SALT210,JUMA2M,SALT16B
+"P-type Mg2+ transporter"	"Membrane transport"	52.09625695	BLAMEL4B,FRESH-SALT210,JUMA2M,SALT16B
+"HSP20 family protein"	"Stress response"	58.00004384	BLAMEL4B,FRESH-SALT210,JUMA2M,SALT16B
+"Ubiquinone biosynthesis protein"	"Ubiquinone biosynthesis"	52.09625695	BLAMEL4B,FRESH-SALT210,JUMA2M,SALT16B
+"Phosphoribosylanthranilate isomerase"	"Aromatic amino acid metabolism"	58.00000121	BLAMEL4B,FRESH-SALT210,SALT16B
+"Shikimate dehydrogenase"	"Aromatic amino acid metabolism"	58.00000121	BLAMEL4B,FRESH-SALT210,SALT16B
+"Tryptophan synthase beta chain"	"Aromatic amino acid metabolism"	58.00000121	BLAMEL4B,FRESH-SALT210,SALT16B
+"ATP-binding cassette, subfamily B, multidrug efflux pump"	"Membrane transport"	53.15050372	BLAMEL4B,FRESH-SALT210,SALT16B
+"Peptide/nickel transport system ATP-binding protein"	"Membrane transport"	58.00000121	BLAMEL4B,FRESH-SALT210,SALT16B
+"Nitrogenase molybdenum-iron protein NifN"	"Nitrogen fixation"	58.00000121	BLAMEL4B,FRESH-SALT210,SALT16B
+"(R)-2-hydroxyacyl-CoA dehydratase activating ATPase"	"Fermentation"	53.15050372	BLAMEL4B,FRESH-SALT210,SALT16B
+"Nitrogenase molybdenum-iron protein beta chain"	"Nitrogen fixation"	58.00000121	BLAMEL4B,JUMA2M,SALT16B
+"Aralkylamine N-acetyltransferase"	"Aromatic amino acid metabolism"	58.00042704	FARO3
+"Peptide methionine sulfoxide reductase msrA/msrB"	"Stress response"	58.00042704	FARO3
+"Isopenicillin-N N-acyltransferase like protein"	"Penicillin biosynthesis"	51.69657757	FARO3,FRESH-SALT210,JUMA2M,SALT16B
+"MoxR-like ATPase"	"Diverse cellular activities"	58.00005919	FARO3,JUMA2M
+"5-amino-6-(D-ribitylamino)uracil---L-tyrosine 4-hydroxyphenyl transferase"	"F420 biosynthesis"	58.00006025	FARO3,SALT16B
+"Tyrosine decarboxylase"	"Aromatic amino acid metabolism"	58.00003029	FRESH-SALT210
+"ATPase family AAA domain-containing protein 2"	"Diverse cellular activities"	58.00003029	FRESH-SALT210
+"Hydroxyacylglutathione hydrolase"	"Pyruvate metabolism"	58.00002064	FRESH-SALT210,JUMA2M
+"O-acetyl-ADP-ribose deacetylase"	"Cell regulation and signaling"	18.80928304	FRESH-SALT210,SALT16B
+"Nickel transport system ATP-binding protein"	"Membrane transport"	58.00000126	FRESH-SALT210,SALT16B
+"Virginiamycin A acetyltransferase"	"Antimicrobial resistance"	13.73684644	JUMA2M
+"Recombination protein RecA"	"DNA metabolism"	13.73684644	JUMA2M
+"Uracil-DNA glycosylase"	"DNA metabolism"	13.73684644	JUMA2M
+"Thymidylate synthase (FAD)"	"Nucleotide metabolism"	13.73684644	JUMA2M
+"UDP-glucuronate 4-epimerase"	"Nucleotide sugar biosynthesis"	13.73684644	JUMA2M
+"Translation initiation factor 1A"	"Protein metabolism"	58.00000359	JUMA2M
